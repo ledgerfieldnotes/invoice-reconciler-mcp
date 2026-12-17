@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "invoice-reconciler-mcp"
+version = "0.3.0"
+description = "Free MCP server that reconciles invoices against payments and refunds on your own computer. No network, no dependencies."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Ledger Fieldnotes" }]
+keywords = ["mcp", "mcp-server", "invoice", "reconciliation", "accounting", "bookkeeping", "month-end", "csv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/clearstream-api/invoice-reconciler-mcp"
+"Full edition" = "https://sigrix.io/mcp/c88e41af-4d89-450b-8789-6154fd8fcb4c"
+
+[project.scripts]
+invoice-reconciler-mcp = "ledgerfieldnotes_reconcile.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ledgerfieldnotes_reconcile"]
