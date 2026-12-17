@@ -21,7 +21,7 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/clearstream-api/invoice-reconciler-mcp"
+Homepage = "https://github.com/ledgerfieldnotes/invoice-reconciler-mcp"
 "Full edition" = "https://sigrix.io/mcp/c88e41af-4d89-450b-8789-6154fd8fcb4c"
 
 [project.scripts]

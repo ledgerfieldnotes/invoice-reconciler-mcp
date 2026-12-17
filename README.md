@@ -15,7 +15,7 @@ You need [uv](https://docs.astral.sh/uv/).
 Claude Code:
 
 ```bash
-claude mcp add invoice-reconciler -- uvx --from git+https://github.com/clearstream-api/invoice-reconciler-mcp invoice-reconciler-mcp
+claude mcp add invoice-reconciler -- uvx --from git+https://github.com/ledgerfieldnotes/invoice-reconciler-mcp invoice-reconciler-mcp
 ```
 
 Claude Desktop (`claude_desktop_config.json`), Cursor, VS Code or any other MCP client:
@@ -25,7 +25,7 @@ Claude Desktop (`claude_desktop_config.json`), Cursor, VS Code or any other MCP 
   "mcpServers": {
     "invoice-reconciler": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/clearstream-api/invoice-reconciler-mcp", "invoice-reconciler-mcp"]
+      "args": ["--from", "git+https://github.com/ledgerfieldnotes/invoice-reconciler-mcp", "invoice-reconciler-mcp"]
     }
   }
 }
